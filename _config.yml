@@ -1,4 +1,5 @@
 plugins:
   - jekyll-remote-theme
-remote_theme: https://github.com/jamigibbs/phantom.git
+  - jekyll-include-cache
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
 title: Ian's homepage
